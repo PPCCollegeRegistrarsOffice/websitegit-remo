@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PPC Registrar's Office</title>
+
+  <!-- Google Font: Lora -->
+  <link href="https://fonts.googleapis.com/css2?family=Lora&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo-title" id="homeLogo">
+        <img src="logo.png" alt="PPC Logo" />
+        <h1>PPC College Registrar's Office</h1>
+      </div>
+      <ul>
+        <li><a href="?view=home" onclick="changeView('home')">Home</a></li>
+        <li><a href="?view=about" onclick="changeView('about')">About</a></li>
+        <li><a href="?view=request" onclick="changeView('request')">Request</a></li>
+        <li><a href="?view=services" onclick="changeView('services')">Services</a></li>
+        <li><a href="?view=contact" onclick="changeView('contact')">Contact Us</a></li>
+        <li><a href="?view=faqs" onclick="changeView('faqs')">FAQs</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+  <h2 style="text-align: center; margin: 3rem 0 1.1rem;"> Welcome to the PPC College Registrar's Office </h2>
+  <p style="font-size: 1.25rem; margin: 1.5rem 0;">
+  Your official source for student records and registration support.
+</p>
+
+
+
+  <div class="advisory-box">
+
+  <h3>Advisory:</h3>
+  <ul>
+    <li><strong>09-OCT-2025:</strong> Advisory Sample5</li>
+    <li><strong>22-MAR-2025:</strong> Advisory Sample4</li>
+    <li><strong>10-AUG-2024:</strong> Advisory Sample3</li>
+    <li><strong>12-MAY-2024:</strong> Advisory Sample2</li>
+    <li><strong>25-JAN-2024:</strong> Advisory Sample1</li>
+    <li><strong>09-OCT-2025:</strong> Advisory Sample5</li>
+    <li><strong>22-MAR-2025:</strong> Advisory Sample4</li>
+    <li><strong>10-AUG-2024:</strong> Advisory Sample3</li>
+    <li><strong>12-MAY-2024:</strong> Advisory Sample2</li>
+    <li><strong>25-JAN-2024:</strong> Advisory Sample1</li>
+  </ul>
+</div>
+    </section>
+
+    
+
+    <section id="about">
+  <h2 style="color: #01437e; text-align: center;">Office of the College Registrar</h2>
+  <p style="text-align: center; max-width: 800px; margin: 0 auto;">
+   The Pangasinan Polytechnic College (PPC) Registrar's Office is entrusted with maintaining the accuracy and integrity of student academic records, ensuring their availability upon request in accordance with established policies and regulations.
+  </p>
+
+  <div style="background-color: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 2rem; margin-top: 2rem; max-width: 900px; margin-left: auto; margin-right: auto;">
+    
+    <h3 style="text-align: center;">Mission</h3>
+    <p style="text-align: center;">
+      To 
+      <strong>deliver accurate, timely, and responsive academic support in records, registration, and enrollment—empowering students and supporting institutional excellence.</strong>
+    </p>
+
+    <h3 style="text-align: center;">Vision</h3>
+    <p style="text-align: center;">
+      A trusted partner in academic success through 
+      <strong>efficient, secure, and student centered services.</strong> 
+    </p>
+
+    <h3 style="text-align: center;">Goals</h3>
+    <ul style="max-width: 700px; margin: 0 auto; padding-left: 1.5rem;">
+      <li><strong>Ensure accurate and secure student records.</strong></li>
+      <li><strong>Provide fast and reliable registration and enrollment services.</strong></li>
+      <li><strong>Support student success through responsive service.</strong></li>
+      <li><strong>Embrace digital solutions for efficient academic processes.</strong></li>
+      <li><strong>Uphold integrity, transparency, and professionalism.</strong></li>
+    </ul>
+
+  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin-top: 2rem;">
+  <div style="flex: 1 1 150px; text-align: center; max-width: 200px;">
+    <img src="verify-icon.png" alt="Verification Icon" style="height: 100px;" />
+  </div>
+  <div style="flex: 1 1 150px; text-align: center; max-width: 200px;">
+    <img src="verify-icon2.png" alt="Issuance Icon" style="height: 100px;" />
+  </div>
+  <div style="flex: 1 1 150px; text-align: center; max-width: 200px;">
+    <img src="verify-icon3.png" alt="Authentication Icon" style="height: 100px;" />
+  </div>
+</div>
+
+</section>
+
+
+<section id="request">
+  <h2 style="text-align: center; margin: 3rem 0 1.1rem;">Request Section</h2>
+
+  <div class="form-wrapper">
+    <p id="formClosedMessage" style="display:none; color: red; text-align: center; font-weight: bold; margin-bottom: 1rem;">
+      ⚠️ The request form is only available from Monday to Friday, 8:30 AM to 4:30 PM.
+    </p>
+
+    <form id="requestForm" style="display: flex; flex-direction: column; gap: 1rem;">
+      <div>
+        <label for="studentName">Name (Last Name, First Name M.I.):</label>
+        <input type="text" id="studentName" name="studentName" placeholder="e.g. Dela Cruz, Juan A." required />
+      </div>
+
+      <div>
+        <label for="studentNo">Student Number:</label>
+        <input type="text" id="studentNo" name="studentNo" required />
+      </div>
+
+      <div>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div>
+        <label for="program">Program:</label>
+        <select id="program" name="program" required>
+          <option value="">Select Program</option>
+          <option value="BACHELOR OF MULTIMEDIA ARTS">BACHELOR OF MULTIMEDIA ARTS</option>
+          <option value="BACHELOR OF SCIENCE IN AGRIBUSINESS">BACHELOR OF SCIENCE IN AGRIBUSINESS</option>
+          <option value="BACHELOR OF PUBLIC ADMINISTRATION major in Local Governance">BACHELOR OF PUBLIC ADMINISTRATION major in Local Governance</option>
+          <option value="BACHELOR OF SPECIAL NEEDS EDUCATION">BACHELOR OF SPECIAL NEEDS EDUCATION</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="block">Block:</label>
+        <select id="block" name="block" required>
+          <option value="">Select Block</option>
+          <option value="A">Block A</option>
+          <option value="B">Block B</option>
+          <option value="C">Block C</option>
+          <option value="D">Block D</option>
+          <option value="E">Block E</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="semester">Semester:</label>
+        <select id="semester" name="semester" required>
+          <option value="">Select</option>
+          <option value="1st">1st Semester</option>
+          <option value="2nd">2nd Semester</option>
+          <option value="Summer">Summer</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="year">Academic Year:</label>
+        <input type="text" id="year" name="year" placeholder="e.g. 2025-2026" required />
+      </div>
+
+<div>
+  <label>Type of Request:</label>
+
+  <div class="request-options">
+    <div class="opt">
+      <input id="req-copy" type="checkbox" name="requestType" value="Copy of Grades">
+      <label for="req-copy">Copy of Grades</label>
+    </div>
+
+    <div class="opt">
+      <input id="req-coe" type="checkbox" name="requestType" value="Certificate of Enrollment">
+      <label for="req-coe">Certificate of Enrollment (COE)</label>
+    </div>
+
+    <div class="opt">
+      <input id="req-cor" type="checkbox" name="requestType" value="Certificate of Registration">
+      <label for="req-cor">Certificate of Registration (COR)</label>
+    </div>
+
+    <div class="opt">
+      <input id="otherRequest" type="checkbox" name="requestType" value="Others">
+      <label for="otherRequest">Others (please specify):</label>
+    </div>
+
+    <div class="opt-textarea">
+      <textarea id="otherRequestInput" name="otherRequestDetail"
+                placeholder="Specify other request here..."
+                style="display: none; margin-top: 0.5rem; width: 90%; height: 90px; padding: 0.75rem; font-size: 1rem; border: 1px solid #ccc; border-radius: 5px; font-family: 'Lora', serif;"></textarea>
+    </div>
+  </div>
+</div>
+
+      <button type="submit" id="submitButton" style="margin-top: 1.5rem; padding: 0.75rem; font-size: 1rem; font-weight: bold; background-color: #0047AB; color: white; border: none; border-radius: 5px; cursor: pointer;">
+        Submit Request
+      </button>
+    </form>
+  </div>
+</section>
+
+
+    <section id="services">
+  <h2 style="text-align: center;">Forms & Services</h2>
+  <p style="text-align: center;">Downloadable forms for students and applicants</p>
+
+  <div class="form-grid">
+  <div class="form-card">
+    <div>
+      <span>Sample Pdf Form</span><br>
+      <span class="updated">Updated: May 2025</span>
+    </div>
+    <a href="Certificate of Enrollment.pdf" target="_blank" download><i class="download-icon">&#128229;</i></a>
+  </div>
+
+  <div class="form-card">
+    <div>
+      <span>Sample Pdf Form</span><br>
+      <span class="updated">Updated: April 2025</span>
+    </div>
+    <a href="Transcript of Records.pdf" target="_blank" download><i class="download-icon">&#128229;</i></a>
+  </div>
+
+  <div class="form-card">
+    <div>
+      <span>Sample Pdf Form</span><br>
+      <span class="updated">Updated: March 2025</span>
+    </div>
+    <a href="SampleForm.pdf" target="_blank" download><i class="download-icon">&#128229;</i></a>
+  </div>
+
+  <div class="form-card">
+    <div>
+      <span>Sample Pdf Form</span><br>
+      <span class="updated">Updated: March 2025</span>
+    </div>
+    <a href="SampleForm.pdf" target="_blank" download><i class="download-icon">&#128229;</i></a>
+  </div>
+  
+  <div class="form-card">
+    <div>
+      <span>Sample Pdf Form</span><br>
+      <span class="updated">Updated: March 2025</span>
+    </div>
+    <a href="SampleForm.pdf" target="_blank" download><i class="download-icon">&#128229;</i></a>
+  </div>
+
+  <div class="form-card">
+    <div>
+      <span>Sample Pdf Form</span><br>
+      <span class="updated">Updated: March 2025</span>
+    </div>
+    <a href="SampleForm.pdf" target="_blank" download><i class="download-icon">&#128229;</i></a>
+  </div>
+
+  <div class="form-card">
+    <div>
+      <span>Sample Pdf Form</span><br>
+      <span class="updated">Updated: March 2025</span>
+    </div>
+    <a href="SampleForm.pdf" target="_blank" download><i class="download-icon">&#128229;</i></a>
+  </div>
+
+  <div class="form-card">
+    <div>
+      <span>Sample Pdf Form</span><br>
+      <span class="updated">Updated: March 2025</span>
+    </div>
+    <a href="SampleForm.pdf" target="_blank" download><i class="download-icon">&#128229;</i></a>
+  </div>
+
+  <div class="form-card">
+    <div>
+      <span>Sample Pdf Form</span><br>
+      <span class="updated">Updated: March 2025</span>
+    </div>
+    <a href="SampleForm.pdf" target="_blank" download><i class="download-icon">&#128229;</i></a>
+  </div>
+
+  <div class="form-card">
+    <div>
+      <span>Sample Pdf Form</span><br>
+      <span class="updated">Updated: March 2025</span>
+    </div>
+    <a href="SampleForm.pdf" target="_blank" download><i class="download-icon">&#128229;</i></a>
+  </div>
+
+  <!-- Add more cards here as needed -->
+</div>
+
+
+<!-- 📌 Privacy notice -->
+<p style="text-align: center; margin-top: 2rem;">
+  <small>
+    By downloading these forms, you agree to our
+    <a href="javascript:void(0)" onclick="showPrivacyModal()" style="color: #0056a3; text-decoration: underline;">data privacy policy</a>.
+  </small>
+</p>
+
+<!-- Modal for Privacy Policy -->
+<div id="privacyModal" style="display:none; position:fixed; top:10%; left:50%; transform:translateX(-50%);
+background:white; padding:1.5rem; border-radius:8px; box-shadow:0 4px 10px rgba(0,0,0,0.3); width:90%; max-width:600px; z-index:1000;">
+  <h3>Data Privacy Policy</h3>
+  <p style="font-size: 0.95rem;">
+    Your personal data will be used solely for the purpose of processing your academic and document-related requests. We ensure confidentiality and security in accordance with our data protection policy.
+  </p>
+  <button onclick="closePrivacyModal()" style="margin-top:1rem; padding: 0.5rem 1rem; border: none; background: #01437e; color: white; border-radius: 5px;">Close</button>
+</div>
+<div id="modalBackdrop" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+background:rgba(0,0,0,0.3); z-index:999;" onclick="closePrivacyModal()"></div>
+
+<script>
+  function showPrivacyModal() {
+    document.getElementById('privacyModal').style.display = 'block';
+    document.getElementById('modalBackdrop').style.display = 'block';
+  }
+
+  function closePrivacyModal() {
+    document.getElementById('privacyModal').style.display = 'none';
+    document.getElementById('modalBackdrop').style.display = 'none';
+  }
+</script>
+
+    
+</section>
+    <section id="contact">
+ <h2 style="text-align: center; margin: 3rem 0;">Contact Us</h2>
+  <div class="contact-info">
+    <p><strong>Address:</strong> PPC Building, Narciso Ramos Sports and Civic Center, Alvear Street, Poblacion, Lingayen, Philippines </p>
+    <p><strong>Email:</strong> <a href="mailto:ppcregistraroffice@gmail.com">ppcregistraroffice@gmail.com</a></p>
+    <p><strong>Phone:</strong> 09XX-XXX-XXXX</p>
+    <p><strong>Office Hours:</strong> Monday to Friday (except holidays), 8:00 AM – 5:00 PM</p>
+  </div>
+
+  
+    <div class="map-container">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3834.620944720555!2d120.22468687589189!3d16.03323594039903!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33915f004e1aa199%3A0xf72f7ce5c5c85de4!2sPangasinan%20Polytechnic%20College!5e0!3m2!1sen!2sph!4v1750149286276!5m2!1sen!2sph" width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" 
+     allowfullscreen="" 
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+    <section id="faqs"> 
+      <h2 style="text-align: center;">Frequently Asked Questions</h2>
+      <li>
+      <strong>How do I request a copy of my grades?</strong><br>
+      You can fill out the request form under the "Request" section of this website. Select “Copy of Grades” as your request type.
+    </li>
+
+    <li>
+      <strong>How long does it take to process requests?</strong><br>
+      Most requests are processed within 3–5 working days.
+    </li>
+
+    <li>
+      <strong>What are the office hours?</strong><br>
+      Monday to Friday, 8:00 AM – 5:00 PM (excluding holidays).
+    </li>
+
+    <li>
+      <strong>Where is the Registrar’s Office located?</strong><br>
+      At the PPC Building, Narciso Ramos Sports & Civic Center, Alvear St., Poblacion, Lingayen, Pangasinan.
+    </li>
+
+    <li>
+      <strong>Can I authorize someone to claim my documents?</strong><br>
+      Yes, but the authorized representative must present a valid ID and an authorization letter.
+    </li>
+
+    <li>
+      <strong>How do I get a Certificate of Registration (COR)?</strong><br>
+      Select "Certificate of Registration" in the Request form. Make sure your enrollment status is active.
+    </li>
+
+    <li>
+      <strong>What if I entered the wrong information in the form?</strong><br>
+      Please email us immediately at <a href="mailto:ppcregistraroffice@gmail.com">ppcregistraroffice@gmail.com</a> with your correction details.
+    </li>
+    </section>
+    
+  </main>
+
+  <footer style="background-color: #01437e; color: white; padding: 1rem; margin-top: .5rem;">
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; max-width: 1600px; margin: 0 auto; gap: 0rem;">
+
+    <!-- Logo Section -->
+    <div style="flex: 1 1 200px;">
+      <img src="logo.png" alt="PPC Logo" style="height: 200px; border-radius: 50%;" />
+    </div>
+
+    <!-- Address Info -->
+<div style="flex: 1 1 300px;">
+  <h3>Address</h3>
+  <p>
+    <a href="https://www.google.com/maps?q=PPC+Building,+Narciso+Ramos+Sports+and+Civic+Center,+Alvear+St.,+Poblacion,+Lingayen,+Pangasinan" 
+       target="_blank" 
+       style="color: white; text-decoration: underline;">
+      PPC Building, Narciso Ramos Sports & Civic Center,<br>Alvear St., Poblacion, Lingayen, Pangasinan
+    </a>
+  </p>
+</div>
+
+
+    <!-- About Registrar -->
+    <div style="flex: 1 1 300px;">
+      <h3>About the Registrar</h3>
+      <p>
+        The Registrar’s Office is responsible for safeguarding and maintaining the accuracy of student academic records, ensuring secure and policy-aligned access upon request.
+      </p>
+    </div>
+
+    <!-- Social Media -->
+    <div style="flex: 1 1 200px;">
+      <h3>Connect With Us</h3>
+      <p>
+        <a href="https://www.facebook.com/pangasinanpolytechniccollege" target="_blank" style="color: white; text-decoration: none;">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" style="height: 24px; vertical-align: middle; margin-right: 8px;" />
+        </a>
+      </p>
+    </div>
+    
+  </div>
+  <div style="text-align: center; margin-top: 0.7rem; font-size: 0.9rem; border-top: 1px solid #ffffff44; padding-top: 0.7rem;">
+    &copy; 2025 Pangasinan Polytechnic College – Registrar's Office. All rights reserved.
+  </div>
+</footer>
+ 
+  <script>
+    document.getElementById("homeLogo").addEventListener("click", function () {
+      document.getElementById("home").scrollIntoView({ behavior: "smooth" });
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
